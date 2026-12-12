@@ -1,0 +1,11 @@
+NCITY        110
+NIND         500
+NGEN         2000
+NMIGR        50
+GEOMETRY     2
+P_PERM       0.06
+P_SHIFT      0.02
+P_SHIFTPERM  0.02
+P_INV        0.1
+P_CROSS      0.7
+P_SEL        2
