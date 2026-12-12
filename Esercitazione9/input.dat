@@ -1,0 +1,10 @@
+NCITY        34
+NIND         500
+NGEN         1000
+GEOMETRY     0
+P_PERM       0.06
+P_SHIFT      0.02
+P_SHIFTPERM  0.02
+P_INV        0.1
+P_CROSS      0.7
+P_SEL        2
